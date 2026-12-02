@@ -17,18 +17,25 @@ Programa desenvolvido em Python para simular o crescimento de um investimento co
 4. Execute no terminal:
    `python projeto.py`
 
-## Exemplo
-Considerando um investimento com:
-- Valor inicial: R$ 1.000,00
-- Aporte mensal: R$ 200,00
-- Taxa de juros: 1% ao mês
-- Período: 12 meses
+## Exemplos de simulação
+Considerando um investimento com valor inicial de R$ 1.000,00, aporte mensal de R$ 200,00 e período de 120 meses (10 anos), foram simulados dois cenários com taxas de juros diferentes.
 
-Resultados:
-- Total investido: R$ 3.400,00
-- Juros recebidos: R$ 224,35
-- Valor final: R$ 3.624,35
+### Cenário 1 – Taxa de juros de 1% ao mês
+**Resultados:**
+- Total investido: R$ 25.000,00
+- Juros recebidos: R$ 24.308,12
+- Valor final: R$ 49.308,12
 
+### Cenário 2 – Taxa de juros de 1,5% ao mês
+**Resultados:**
+- Total investido: R$ 25.000,00
+- Juros recebidos: R$ 47.226,96
+- Valor final: R$ 72.226,96
+
+**Comparação dos cenários:**
+Mantendo o mesmo valor inicial, os mesmos aportes mensais e o mesmo período, o aumento da taxa de juros de 1% para 1,5% ao mês gera uma diferença de R$ 22.918,84 no valor final.
+**Observação:** As taxas utilizadas são apenas exemplos. O usuário pode inserir diferentes taxas de juros para realizar suas próprias simulações.
+ 
 ## Conceitos utilizados
 - Programação orientada a objetos (classes e objetos).
 - Listas e tuplas.
