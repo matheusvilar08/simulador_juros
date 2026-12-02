@@ -30,12 +30,12 @@ class Investimento:
         print('\n' + '=' * 35)
         print('          RESULTADO')
         print('=' * 35)
-        print(f'Total investido:    R$ {investido:,.2f}')
-        print(f'Rendimento (juros): R$ {juros:,.2f}')
+        print(f'Total investido:    R$ {investido:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.'))
+        print(f'Rendimento (juros): R$ {juros:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.'))
         print(f'Participação do dinheiro investido: {porcentagem_investido:.2f}%')
         print(f'Participação dos juros: {porcentagem_juros:.2f}%')
         print('-' * 35)
-        print(f'Valor final:        R$ {final:,.2f}')
+        print(f'Valor final:        R$ {final:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.'))
         print('=' * 35)
 
     def mostrar_evolucao(self):
@@ -64,8 +64,7 @@ class Investimento:
         plt.ylabel('Valor (R$)')
 
         plt.gca().yaxis.set_major_formatter(
-            ticker.FuncFormatter(lambda x, pos: f'R$ {x:,.0f}')
-        )
+            ticker.FuncFormatter(lambda x, pos: f'R$ {x:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')))
 
         plt.legend()
         plt.grid(True, alpha=0.3)
@@ -76,6 +75,7 @@ class Investimento:
 
     def comparar_grafico(self, outro_investimento):
         import matplotlib.pyplot as plt
+        import matplotlib.ticker as ticker
 
         meses = [mes for mes, saldo in self.historico]
         saldos_1 = [saldo for mes, saldo in self.historico]
@@ -91,6 +91,7 @@ class Investimento:
         plt.title('Comparação entre investimentos')
         plt.xlabel('Meses')
         plt.ylabel('Valor (R$)')
+        plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(lambda x, pos: f'R$ {x:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')))
 
         plt.legend()
         plt.grid(True, alpha=0.3)
@@ -175,8 +176,8 @@ investimento_comparacao = Investimento(inicial, aporte, taxa_comparacao, meses)
 resultado_comparacao = investimento_comparacao.simular()
 
 print()
-print(f'Valor final com a taxa original ({taxa}%): R$ {inv.simular():,.2f}')
-print(f'Valor final com a nova taxa ({taxa_comparacao}%): R$ {resultado_comparacao:,.2f}')
+print(f'Valor final com a taxa original ({taxa}%): R$ {inv.simular():,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.'))
+print(f'Valor final com a nova taxa ({taxa_comparacao}%): R$ {resultado_comparacao:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.'))
 
 
 # GRAFICOS
