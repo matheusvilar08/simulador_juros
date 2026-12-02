@@ -1,30 +1,47 @@
 # Simulador de Juros Compostos
+Programa desenvolvido em Python para simular o crescimento de um investimento com aportes mensais, permitindo visualizar a evolução do patrimônio ao longo do tempo.
 
-- Programa em Python que simula o crescimento de um investimento com aportes mensais.
+## O que o programa faz
+- Solicita o valor inicial, o aporte mensal, a taxa de juros mensal e o período do investimento.
+- Calcula o total investido, os juros recebidos e o valor final.
+- Apresenta a evolução do saldo mês a mês.
+- Compara o resultado de dois investimentos com taxas de juros diferentes.
+- Gera gráficos para visualizar o crescimento do investimento e comparar os resultados.
+- Valida as entradas do usuário, rejeitando valores negativos e entradas inválidas.
 
- O que ele faz:
-- Pede o valor inicial, o aporte mensal, a taxa de juros ao mês e o tempo em meses
-- Calcula o total investido, os juros recebidos e o valor final
-- Mostra a evolução do saldo mês a mês
-- Valida a entrada do usuário (rejeita letras e valores negativos)
+## Como executar
+1. Instale o Python 3.
+2. Baixe ou clone este repositório.
+3. Instale a biblioteca necessária:
+   `pip install matplotlib`
+4. Execute no terminal:
+   `python projeto.py`
 
-Como rodar:
-1. Instale o Python 3
-2. Baixe o arquivo `projeto.py`
-3. No terminal, execute: `python projeto.py`
+## Exemplo
+Considerando um investimento com:
+- Valor inicial: R$ 1.000,00
+- Aporte mensal: R$ 200,00
+- Taxa de juros: 1% ao mês
+- Período: 12 meses
 
-Exemplo: 
-- Com R$ 1.000 inicial, R$ 200 por mês, 1% ao mês e 12 meses:
-- Total investido: R$ 3,400.00
-- Juros recebidos: R$ 224.35
-- Valor final total: R$ 3,624.35
+Resultados:
+- Total investido: R$ 3.400,00
+- Juros recebidos: R$ 224,35
+- Valor final: R$ 3.624,35
 
-Conceitos usados
-- Classes e objetos, listas, tuplas, funções, laços (`for` e `while`), `try/except` e f-strings.
+## Conceitos utilizados
+- Programação orientada a objetos (classes e objetos).
+- Listas e tuplas.
+- Funções e métodos.
+- Estruturas de repetição (`for` e `while`).
+- Tratamento de exceções (`try/except`).
+- Formatação de strings (f-strings).
+- Visualização de dados com Matplotlib.
 
-Próximos passos:
-- [ ] Gráfico com matplotlib
-- [ ] Interface web com Streamlit
+## Próximos passos
+- [ ] Desenvolver uma interface web utilizando Streamlit.
+- [ ] Melhorar a apresentação visual dos resultados.
 
-Autor:
-Matheus Vilar Pereira - estudante de Engenharia da Computação 
+## Autor
+**Matheus Vilar Pereira**  
+Estudante de Engenharia da Computação.
