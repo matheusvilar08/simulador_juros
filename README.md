@@ -42,6 +42,12 @@ Resultados:
 - [ ] Desenvolver uma interface web utilizando Streamlit.
 - [ ] Melhorar a apresentação visual dos resultados.
 
+## Gráficos do projeto:
+### Evolução do investimento
+![Gráfico](grafico.png)
+### Comparação entre investimentos
+![Comparação](comparacao.png)
+
 ## Autor
 **Matheus Vilar Pereira**  
 Estudante de Engenharia da Computação.
